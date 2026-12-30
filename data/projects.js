@@ -713,5 +713,74 @@ window.SF_PROJECTS = [
     ],
     "scope": "재고 현황, 발주 우선순위, 외부몰 주문과 실패 기록을 관리하는 화면을 만들었습니다.",
     "result": "재고 부족, 발주 대상, 외부몰 주문 결과와 신고 일정을 같은 운영 화면에서 관리할 수 있습니다."
+  },
+  {
+    "id": "local-llm",
+    "title": "GB10 로컬 LLM 운영 환경 구축",
+    "short": "NVIDIA GB10 기반으로 로컬 LLM·이미지·음성 모델을 연결한 사내 AI 실행 환경",
+    "headline": "외부 API 의존을 줄이고 로컬 AI 실행 흐름을 하나의 환경으로 연결",
+    "category": "AI·데이터 인프라",
+    "kind": "NVIDIA GB10 · Ollama · WebUI",
+    "date": "2026.12",
+    "cover": "assets/portfolio/local-llm/01-local-llm.png",
+    "gallery": [
+      "assets/portfolio/local-llm/01-local-llm.png"
+    ],
+    "url": "",
+    "stack": [
+      "NVIDIA GB10",
+      "Docker",
+      "Ollama",
+      "Qwen",
+      "gpt-oss",
+      "Flux.1",
+      "로컬 ASR/TTS",
+      "HTTPS API"
+    ],
+    "capabilities": [
+      "ai",
+      "backend",
+      "devops"
+    ],
+    "features": [
+      "Qwen·gpt-oss 로컬 모델 실행",
+      "이미지·비디오 생성 워크플로 연결",
+      "로컬 ASR/TTS와 원격 실행 환경 구성"
+    ],
+    "scope": "GIGABYTE AI TOP ATOM·NVIDIA GB10을 기반으로 로컬 LLM, 이미지·비디오 생성, 음성 처리 컨테이너를 연결하고 모델 상태와 실행 흐름을 확인할 수 있는 사내 AI 환경을 구성했습니다.",
+    "result": "모델을 외부 서비스에 매번 보내지 않고 로컬 장비에서 대화·생성·음성 작업을 이어갈 수 있는 실행 기반을 마련했습니다."
+  },
+  {
+    "id": "ai-output-quality",
+    "title": "AI 생성 결과물 품질 고도화",
+    "short": "AI로 만든 이미지·영상 결과물을 설정·워크플로·검수 기준으로 반복 개선하는 품질화 작업",
+    "headline": "한 번 생성하고 끝내지 않고 결과물의 품질을 반복 검증하고 높입니다",
+    "category": "AI 생성 품질",
+    "kind": "생성형 미디어 워크플로",
+    "date": "2026.12",
+    "cover": "assets/portfolio/ai-output-quality/01-ai-quality.png",
+    "gallery": [
+      "assets/portfolio/ai-output-quality/01-ai-quality.png"
+    ],
+    "url": "",
+    "stack": [
+      "Flux.1 dev",
+      "Wan 2.2",
+      "ComfyUI",
+      "Docker",
+      "Prompt control",
+      "Workflow QA"
+    ],
+    "capabilities": [
+      "ai",
+      "devops"
+    ],
+    "features": [
+      "생성 모델과 품질 프로파일 분리",
+      "프롬프트·워크플로·출력 결과 비교",
+      "재현 가능한 품질 설정과 검수 흐름"
+    ],
+    "scope": "AI로 만든 결과물을 그대로 사용하는 대신 생성 모델, 프롬프트, 워크플로와 출력 설정을 분리해 품질을 비교하고 반복 개선할 수 있는 구조로 정리했습니다.",
+    "result": "생성 결과의 편차를 줄이고, 원하는 수준의 이미지·영상 결과물을 다시 만들 수 있도록 품질 설정과 검수 흐름을 고도화했습니다."
   }
 ];
