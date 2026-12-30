@@ -1,5 +1,17 @@
 User-agent: *
 Allow: /
 
+# AI search crawlers: SuaveForge content is public and may be cited in search answers.
+User-agent: OAI-SearchBot
+Allow: /
+User-agent: ChatGPT-User
+Allow: /
+User-agent: PerplexityBot
+Allow: /
+User-agent: ClaudeBot
+Allow: /
+User-agent: Google-Extended
+Allow: /
+
 Sitemap: https://suaveforge.com/sitemap.xml
 Sitemap: https://suaveforge.com/sitemap-services.xml
