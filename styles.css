@@ -4301,7 +4301,7 @@ body { font-size: 16px; line-height: 1.65; }
 /* AI-first homepage hierarchy */
 .hero-ai { min-height: 760px; padding: 142px 0 86px; overflow: hidden; background: var(--paper); }
 .hero-ai-grid { position: relative; z-index: 2; display: grid; grid-template-columns: minmax(0,.82fr) minmax(500px,1.18fr); align-items: center; gap: clamp(42px,6vw,96px); }
-.hero-ai-copy h1 { max-width: 760px; margin: 0; font-size: clamp(54px,6.4vw,96px); line-height: .99; letter-spacing: -.075em; }
+.hero-ai-copy h1 { max-width: 760px; margin: 0; font-size: clamp(50px,4.8vw,74px); line-height: .99; letter-spacing: -.075em; }
 .hero-ai-copy h1 span { color: var(--accent); }
 .hero-ai-lead { max-width: 600px; margin: 28px 0 0; color: #545a63; font-size: clamp(17px,1.35vw,20px); line-height: 1.75; }
 .hero-ai-actions { margin-top: 32px; }
@@ -4366,7 +4366,7 @@ body { font-size: 16px; line-height: 1.65; }
 @media (max-width: 760px) {
   .hero-ai { padding: 88px 0 34px; }
   .hero-ai-grid { gap: 28px; }
-  .hero-ai-copy h1 { max-width: none; font-size: 40px; line-height: 1.04; letter-spacing: -.08em; word-break: keep-all; overflow-wrap: normal; }
+  .hero-ai-copy h1 { max-width: none; font-size: 38px; line-height: 1.04; letter-spacing: -.08em; word-break: keep-all; overflow-wrap: normal; }
   .hero-ai-lead { margin-top: 18px; font-size: 15px; line-height: 1.62; word-break: keep-all; }
   .hero-ai-actions { flex-direction: row; gap: 18px; margin-top: 22px; }
   .hero-ai-actions .button { min-height: 48px; font-size: 12px; gap: 12px; }
