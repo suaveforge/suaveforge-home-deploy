@@ -4361,3 +4361,39 @@ body { font-size: 16px; line-height: 1.65; }
   .ai-priority-cases { grid-template-columns: 1fr; padding: 16px 0; }
   .ai-priority-cases a { min-height: 72px; border-left: 0; border-top: 1px solid rgba(255,255,255,.16); }
 }
+
+/* Mobile AI-first correction */
+@media (max-width: 760px) {
+  .hero-ai { padding: 88px 0 34px; }
+  .hero-ai-grid { gap: 28px; }
+  .hero-ai-copy h1 { max-width: none; font-size: 40px; line-height: 1.04; letter-spacing: -.08em; word-break: keep-all; overflow-wrap: normal; }
+  .hero-ai-lead { margin-top: 18px; font-size: 15px; line-height: 1.62; word-break: keep-all; }
+  .hero-ai-actions { flex-direction: row; gap: 18px; margin-top: 22px; }
+  .hero-ai-actions .button { min-height: 48px; font-size: 12px; gap: 12px; }
+  .hero-ai-actions .button-primary { padding: 0 18px; }
+  .hero-ai-proof { margin-top: 22px; padding-top: 14px; }
+  .hero-ai-proof strong { font-size: 11px; }
+  .hero-ai-visual { padding: 12px; box-shadow: 8px 10px 0 rgba(17,19,24,.08); }
+  .hero-ai-visual-head { flex-direction: row; align-items: center; gap: 8px; padding-bottom: 10px; font-size: 8px; }
+  .hero-ai-visual-head b { font-size: 7px; }
+  .hero-ai-visual img { height: auto; aspect-ratio: 1.7; object-fit: cover; margin: 10px 0; }
+  .hero-ai-visual-foot { flex-direction: row; align-items: flex-start; gap: 12px; padding-top: 10px; }
+  .hero-ai-visual-foot b { font-size: 8px; }
+  .hero-ai-visual-foot span { font-size: 9px; }
+  .trust-strip { display: none; }
+  .ai-priority { padding: 54px 0 62px; }
+  .ai-priority-heading h2 { font-size: 38px; line-height: 1.08; word-break: keep-all; }
+  .ai-priority-heading > p { font-size: 13px; }
+  .ai-priority-grid { margin-top: 28px; }
+  .ai-priority-card { min-height: 220px; padding: 18px; }
+  .ai-priority-card small { margin-top: 28px; }
+  .ai-priority-card h3 { font-size: 22px; }
+  .ai-priority-card p { font-size: 12px; }
+  .ai-priority-card em { padding-top: 16px; }
+}
+@media (max-width: 390px) {
+  .hero-ai-copy h1 { font-size: 36px; }
+  .hero-ai-actions { gap: 12px; }
+  .hero-ai-actions .button-primary { padding: 0 14px; }
+  .hero-ai-actions .button-text { font-size: 11px; }
+}
