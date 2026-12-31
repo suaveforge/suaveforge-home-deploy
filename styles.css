@@ -4407,3 +4407,39 @@ body { font-size: 16px; line-height: 1.65; }
   .hero-ai-visual-foot { grid-template-columns: repeat(2,minmax(0,1fr)); gap: 12px; }
   .hero-ai-visual-foot a { min-height: 42px; }
 }
+
+
+/* AI GHOST homepage: one visual, four clear services */
+.hero-ghost { background:#f7f6f2; min-height:clamp(680px,82vh,860px); display:flex; align-items:center; }
+.hero-ghost-inner { display:grid; grid-template-columns:minmax(280px,.8fr) minmax(520px,1.2fr); gap:clamp(36px,7vw,120px); align-items:center; padding:92px 0 78px; }
+.hero-ghost-copy h1 { font-size:clamp(76px,11vw,168px); line-height:.9; letter-spacing:-.09em; margin:18px 0 24px; }
+.hero-ghost-lead { max-width:420px; color:#555b65; font-size:clamp(17px,1.5vw,23px); line-height:1.6; letter-spacing:-.04em; }
+.hero-ghost-copy .button { margin-top:28px; }
+.hero-ghost-stage { display:grid; gap:22px; }
+.hero-ghost-art { min-height:330px; display:grid; place-items:center; background:#101217; border-radius:28px; overflow:hidden; }
+.hero-ghost-art img { width:min(62%,390px); height:auto; display:block; filter:drop-shadow(0 22px 30px rgba(0,0,0,.28)); }
+.hero-ghost-services { display:grid; grid-template-columns:repeat(4,minmax(0,1fr)); gap:10px; }
+.ghost-service { color:#111318; text-decoration:none; border-top:2px solid #111318; padding:14px 8px 5px; min-height:76px; transition:background .2s,color .2s,transform .2s; }
+.ghost-service strong,.ghost-service span { display:block; }
+.ghost-service strong { font-size:14px; line-height:1.25; letter-spacing:-.04em; }
+.ghost-service span { color:#6e747e; font-size:12px; margin-top:8px; line-height:1.35; }
+.ghost-service:hover,.ghost-service:focus-visible { background:#d52f2f; color:#fff; transform:translateY(-3px); padding-left:12px; padding-right:12px; }
+.ghost-service:hover span,.ghost-service:focus-visible span { color:#fff; }
+.ai-ghost-details { background:#111318; color:#fff; padding:110px 0; }
+.ai-ghost-details .ai-priority-heading { margin-bottom:40px; }
+.ai-ghost-details .ai-priority-heading p { color:#aeb3bb; }
+.ghost-detail-list { border-top:1px solid rgba(255,255,255,.25); }
+.ghost-detail { border-bottom:1px solid rgba(255,255,255,.25); }
+.ghost-detail summary { display:grid; grid-template-columns:56px minmax(180px,1fr) minmax(220px,.8fr) 30px; gap:18px; align-items:center; list-style:none; cursor:pointer; padding:24px 0; }
+.ghost-detail summary::-webkit-details-marker { display:none; }
+.ghost-detail summary span { color:#ef4038; font-size:13px; }
+.ghost-detail summary b { font-size:clamp(22px,2.2vw,34px); letter-spacing:-.05em; }
+.ghost-detail summary em { color:#aeb3bb; font-style:normal; font-size:15px; }
+.ghost-detail summary i { font-style:normal; color:#ef4038; font-size:24px; text-align:right; }
+.ghost-detail[open] summary i { transform:rotate(45deg); }
+.ghost-detail-body { display:grid; grid-template-columns:repeat(3,minmax(0,1fr)) auto auto; gap:18px; padding:0 0 28px 74px; color:#c8ccd2; font-size:14px; line-height:1.6; }
+.ghost-detail-body p { margin:0; }
+.ghost-detail-body strong { color:#fff; display:block; margin-bottom:4px; }
+.ghost-detail-body a { color:#fff; text-decoration:underline; text-underline-offset:4px; align-self:end; white-space:nowrap; }
+@media (max-width:900px) { .hero-ghost-inner { grid-template-columns:1fr; padding-top:72px; } .hero-ghost-copy h1 { font-size:clamp(76px,23vw,132px); } .hero-ghost-art { min-height:300px; } .hero-ghost-services { grid-template-columns:repeat(2,minmax(0,1fr)); } .ghost-detail summary { grid-template-columns:36px 1fr 30px; } .ghost-detail summary em { grid-column:2; grid-row:2; } .ghost-detail-body { grid-template-columns:1fr; padding-left:36px; } .ghost-detail-body a { align-self:auto; } }
+@media (max-width:560px) { .hero-ghost { min-height:auto; } .hero-ghost-inner { padding:58px 20px 48px; gap:34px; } .hero-ghost-copy h1 { font-size:clamp(72px,24vw,104px); } .hero-ghost-lead { font-size:16px; } .hero-ghost-art { min-height:250px; border-radius:20px; } .hero-ghost-art img { width:76%; } .hero-ghost-services { gap:8px; } .ghost-service { min-height:82px; padding:12px 8px; } .ghost-service strong { font-size:13px; } .ai-ghost-details { padding:72px 0; } .ai-ghost-details .container { padding-left:20px; padding-right:20px; } .ghost-detail summary { padding:20px 0; } }
