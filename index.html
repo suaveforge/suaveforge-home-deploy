@@ -131,8 +131,9 @@
 .ai-card-hero .ghost-service{display:flex;flex-direction:column;justify-content:flex-end;height:clamp(13rem,27vh,18rem);min-height:0;padding:0;overflow:hidden;border:0;border-radius:1.25rem;background:#111318;color:#fff;text-decoration:none;position:relative}
 .ai-card-hero .ghost-service:nth-child(2){background:#d52f2f}
 .ai-card-hero .ghost-service:nth-child(3),.ai-card-hero .ghost-service:nth-child(4){background:#fff;color:#111318;border:2px solid #111318}
-.ai-card-hero .ghost-service img{display:block;width:100%;height:calc(100% - 3.7rem);object-fit:cover;object-position:center}
-.ai-card-hero .ghost-service strong{position:absolute;left:1.25rem;bottom:1.15rem;font-size:clamp(1.05rem,1.8vw,1.6rem);line-height:1;letter-spacing:-.06em}
+.ai-card-hero .ghost-service img{position:absolute;inset:0;display:block;width:100%;height:100%;object-fit:cover;object-position:center;z-index:0}
+.ai-card-hero .ghost-service::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(0,0,0,0) 42%,rgba(0,0,0,.72) 100%);z-index:1;pointer-events:none}
+.ai-card-hero .ghost-service strong{position:absolute;left:1.25rem;right:1.25rem;bottom:1.15rem;z-index:2;color:#fff;font-size:clamp(1.05rem,1.8vw,1.6rem);line-height:1;letter-spacing:-.06em;text-shadow:0 2px 12px rgba(0,0,0,.72)}
 .ai-card-hero .ghost-service span{display:none}
 @media(max-width:700px){
  .ai-card-hero{min-height:0;padding:3.25rem 0 3rem;display:block}
@@ -141,8 +142,8 @@
  .ai-card-hero .hero-ghost-copy h1{font-size:clamp(5rem,24vw,8rem)}
  .ai-card-hero .hero-ghost-services{grid-template-columns:1fr;gap:.85rem}
  .ai-card-hero .ghost-service{height:18rem;min-height:0;border-radius:1rem}
- .ai-card-hero .ghost-service img{height:calc(100% - 3.7rem)}
- .ai-card-hero .ghost-service strong{left:1.15rem;bottom:1.05rem;font-size:1.45rem}
+ .ai-card-hero .ghost-service img{object-position:center}
+ .ai-card-hero .ghost-service strong{left:1.15rem;right:1.15rem;bottom:1.05rem;font-size:1.45rem}
 }
 .ai-card-hero{overflow:hidden}
 .ai-card-hero .container.hero-ghost-inner{width:100%;max-width:var(--container);padding-left:var(--pad);padding-right:var(--pad);margin-inline:auto;min-width:0}
