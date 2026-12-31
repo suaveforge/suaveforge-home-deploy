@@ -144,7 +144,12 @@
  .ai-card-hero .ghost-service img{height:calc(100% - 3.7rem)}
  .ai-card-hero .ghost-service strong{left:1.15rem;bottom:1.05rem;font-size:1.45rem}
 }
-</style>
+.ai-card-hero{overflow:hidden}
+.ai-card-hero .container.hero-ghost-inner{width:100%;max-width:var(--container);padding-left:var(--pad);padding-right:var(--pad);margin-inline:auto;min-width:0}
+.ai-card-hero .hero-ghost-copy{min-width:0;overflow:visible}
+.ai-card-hero .hero-ghost-copy h1{white-space:nowrap;overflow:visible;transform:none}
+.ai-card-hero .hero-ghost-stage,.ai-card-hero .hero-ghost-services,.ai-card-hero .ghost-service{min-width:0}
+@media(max-width:700px){.ai-card-hero .container.hero-ghost-inner{width:100%;padding-left:var(--pad);padding-right:var(--pad)}.ai-card-hero .hero-ghost-copy h1{font-size:clamp(4.5rem,22vw,7rem)}}</style>
 <div class="container hero-ghost-inner">
 <div class="hero-ghost-copy reveal"><p class="eyebrow">SUAVEFORGE AI STUDIO</p><h1>AI귀신</h1></div>
 <div class="hero-ghost-stage reveal">
